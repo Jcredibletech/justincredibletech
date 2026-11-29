@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/gas-prices-drop-72-cents-month-3-53-aaa.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "split",
+  "style_auto": false,
+  "duration": 32.9,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 31.15,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.42,
+      "idx": 0,
+      "vis_end": 2.7,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.7,
+      "end": 9.78,
+      "idx": 1,
+      "vis_end": 10.06,
+      "start_vis": 2.7
+    },
+    {
+      "kind": "beat",
+      "start": 10.06,
+      "end": 17.73,
+      "idx": 2,
+      "vis_end": 18.01,
+      "start_vis": 10.06
+    },
+    {
+      "kind": "beat",
+      "start": 18.01,
+      "end": 24.39,
+      "idx": 3,
+      "vis_end": 24.67,
+      "start_vis": 18.01
+    },
+    {
+      "kind": "outro",
+      "start": 24.67,
+      "end": 30.55,
+      "idx": 4,
+      "vis_end": 31.15,
+      "start_vis": 24.67
+    }
+  ]
+}
