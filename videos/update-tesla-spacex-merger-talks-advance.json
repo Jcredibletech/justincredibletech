@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/update-tesla-spacex-merger-talks-advance.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "clean",
+  "style_auto": true,
+  "duration": 32.25,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 30.52,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.36,
+      "idx": 0,
+      "vis_end": 2.64,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.64,
+      "end": 11.08,
+      "idx": 1,
+      "vis_end": 11.36,
+      "start_vis": 2.64
+    },
+    {
+      "kind": "beat",
+      "start": 11.36,
+      "end": 19.73,
+      "idx": 2,
+      "vis_end": 20.01,
+      "start_vis": 11.36
+    },
+    {
+      "kind": "beat",
+      "start": 20.01,
+      "end": 24.01,
+      "idx": 3,
+      "vis_end": 24.29,
+      "start_vis": 20.01
+    },
+    {
+      "kind": "outro",
+      "start": 24.29,
+      "end": 29.92,
+      "idx": 4,
+      "vis_end": 30.52,
+      "start_vis": 24.29
+    }
+  ]
+}
