@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/gas-tax-holidays-end-north-carolina-georgia-indiana.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "classic",
+  "style_auto": true,
+  "duration": 32.8,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 31.05,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.27,
+      "idx": 0,
+      "vis_end": 2.55,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.55,
+      "end": 12.77,
+      "idx": 1,
+      "vis_end": 13.05,
+      "start_vis": 2.55
+    },
+    {
+      "kind": "beat",
+      "start": 13.05,
+      "end": 18.26,
+      "idx": 2,
+      "vis_end": 18.54,
+      "start_vis": 13.05
+    },
+    {
+      "kind": "beat",
+      "start": 18.54,
+      "end": 24.21,
+      "idx": 3,
+      "vis_end": 24.49,
+      "start_vis": 18.54
+    },
+    {
+      "kind": "outro",
+      "start": 24.49,
+      "end": 30.45,
+      "idx": 4,
+      "vis_end": 31.05,
+      "start_vis": 24.49
+    }
+  ]
+}
