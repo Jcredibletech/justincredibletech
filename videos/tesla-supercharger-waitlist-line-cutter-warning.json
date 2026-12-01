@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/tesla-supercharger-waitlist-line-cutter-warning.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "card",
+  "style_auto": false,
+  "duration": 32.01,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 30.31,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.5,
+      "idx": 0,
+      "vis_end": 2.78,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.78,
+      "end": 10.94,
+      "idx": 1,
+      "vis_end": 11.22,
+      "start_vis": 2.78
+    },
+    {
+      "kind": "beat",
+      "start": 11.22,
+      "end": 19.31,
+      "idx": 2,
+      "vis_end": 19.59,
+      "start_vis": 11.22
+    },
+    {
+      "kind": "beat",
+      "start": 19.59,
+      "end": 24.18,
+      "idx": 3,
+      "vis_end": 24.46,
+      "start_vis": 19.59
+    },
+    {
+      "kind": "outro",
+      "start": 24.46,
+      "end": 29.71,
+      "idx": 4,
+      "vis_end": 30.31,
+      "start_vis": 24.46
+    }
+  ]
+}
