@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/warren-buffett-dies-at-96-berkshire-index-fund.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "clean",
+  "style_auto": false,
+  "duration": 32.99,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 31.19,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.47,
+      "idx": 0,
+      "vis_end": 2.75,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.75,
+      "end": 11.12,
+      "idx": 1,
+      "vis_end": 11.4,
+      "start_vis": 2.75
+    },
+    {
+      "kind": "beat",
+      "start": 11.4,
+      "end": 19.01,
+      "idx": 2,
+      "vis_end": 19.29,
+      "start_vis": 11.4
+    },
+    {
+      "kind": "beat",
+      "start": 19.29,
+      "end": 24.37,
+      "idx": 3,
+      "vis_end": 24.65,
+      "start_vis": 19.29
+    },
+    {
+      "kind": "outro",
+      "start": 24.65,
+      "end": 30.59,
+      "idx": 4,
+      "vis_end": 31.19,
+      "start_vis": 24.65
+    }
+  ]
+}
