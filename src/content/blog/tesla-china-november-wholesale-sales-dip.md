@@ -10,6 +10,8 @@ imageAlt: "Aerial view of Tesla's Gigafactory Shanghai, a sprawling complex of l
 imageCredit: "China News Service / CC BY 3.0, via Wikimedia Commons (aerial view of Gigafactory Shanghai, 2023)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/tesla-china-november-wholesale-sales-dip.mp4" poster="/justincredibletech/videos/tesla-china-november-wholesale-sales-dip.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 **Tesla's** Shanghai factory sold **85,729** cars in **November 2026**, down **1.1%** from **86,700** a year earlier, according to China Passenger Car Association (CPCA) data released **Wednesday, Dec. 2** and reported by [Reuters](https://www.investing.com/news/economic-indicators/teslas-november-chinamade-ev-sales-fall-11-year-on-year-5061349) and [CnEVPost](https://cnevpost.com/2026/12/02/tesla-china-nov-2026-wholesale-sales/). It's the first year-over-year drop after **12 straight months** of growth.
 
 ## What the number means
@@ -37,6 +39,8 @@ China is Tesla's biggest production base, and Giga Shanghai can build about 1 mi
 ## What's next
 
 Tesla holds its annual shareholder meeting on Thursday, Dec. 3, at Giga Texas, while talks over a possible merger with SpaceX continue ([background here](/blog/update-tesla-spacex-merger-talks-advance/)). Tesla's fourth-quarter delivery report is expected in early January. More EV news is on [JustinCredible EV](/ev/).
+
+*Video photos: China News Service (CC BY 3.0), Damian B Oh (CC BY-SA 4.0) and OWS Photography (CC BY 4.0), via Wikimedia Commons.*
 
 **Sources:** [Reuters via Investing.com](https://www.investing.com/news/economic-indicators/teslas-november-chinamade-ev-sales-fall-11-year-on-year-5061349), [CnEVPost](https://cnevpost.com/2026/12/02/tesla-china-nov-2026-wholesale-sales/), [Electrek (annual meeting)](https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/)
 
