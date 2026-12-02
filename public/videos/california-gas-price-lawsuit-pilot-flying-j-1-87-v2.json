@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/california-gas-price-lawsuit-pilot-flying-j-1-87-v2.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "classic",
+  "style_auto": false,
+  "duration": 34.29,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 32.49,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.46,
+      "idx": 0,
+      "vis_end": 2.74,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.74,
+      "end": 13.63,
+      "idx": 1,
+      "vis_end": 13.91,
+      "start_vis": 2.74
+    },
+    {
+      "kind": "beat",
+      "start": 13.91,
+      "end": 22.25,
+      "idx": 2,
+      "vis_end": 22.53,
+      "start_vis": 13.91
+    },
+    {
+      "kind": "beat",
+      "start": 22.53,
+      "end": 26.06,
+      "idx": 3,
+      "vis_end": 26.34,
+      "start_vis": 22.53
+    },
+    {
+      "kind": "outro",
+      "start": 26.34,
+      "end": 31.89,
+      "idx": 4,
+      "vis_end": 32.49,
+      "start_vis": 26.34
+    }
+  ]
+}

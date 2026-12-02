@@ -12,7 +12,7 @@ imageCredit: "Eric Polk / CC BY-SA 4.0, via Wikimedia Commons (file photo, Hawai
 
 If you filled up in California in the fall of 2023, the state now says part of what you paid wasn't the market at work. **California sued Pilot Travel Centers, the Berkshire Hathaway-owned company behind Pilot and Flying J, on Tuesday, Dec. 1**, alleging its traders pushed Southern California wholesale gasoline as much as **$1.87 a gallon above the national benchmark** in September 2023.
 
-<video controls playsinline preload="metadata" src="/justincredibletech/videos/california-gas-price-lawsuit-pilot-flying-j-1-87.mp4" poster="/justincredibletech/videos/california-gas-price-lawsuit-pilot-flying-j-1-87.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/california-gas-price-lawsuit-pilot-flying-j-1-87-v2.mp4" poster="/justincredibletech/videos/california-gas-price-lawsuit-pilot-flying-j-1-87-v2.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
 
 ## What California alleges
 
@@ -31,7 +31,7 @@ California wants the companies to give up the alleged illegal profits, pay resti
 
 ## The other side
 
-These are allegations, and nothing has been proven in court. Representatives for Pilot and Berkshire Hathaway didn't immediately respond to requests for comment, [Bloomberg Law](https://news.bloomberglaw.com/litigation/california-sues-berkshire-over-alleged-gas-manipulation-scheme) and Reuters reported. Separately from anything alleged in this case, Californians pay some of the highest gas taxes and fees in the country, and the state's special cleaner-burning fuel blend and relatively isolated refining market are long-standing reasons its prices run above the national average, as the [U.S. Energy Information Administration](https://www.eia.gov/energyexplained/gasoline/regional-price-differences.php) explains.
+These are allegations, and nothing has been proven in court. Pilot denies them. In a statement reported by the [Associated Press](https://apnews.com/article/california-pilot-truck-stop-gas-gasoline-prices-0fef3c36aa313ea2babf15330ce5c713) and [KCRA](https://www.kcra.com/article/california-gas-price-manipulation-lawsuit/74580360), the company called the state's claims "unfounded, inaccurate, and misleading" and said it "intends to vigorously dispute them in court." Pilot said it has "cooperated in good faith with California regulators" for three years and accused the state of being "more interested in politics than the truth." Berkshire Hathaway hadn't commented as of Tuesday evening, KCRA reported. Separately from anything alleged in this case, Californians pay some of the highest gas taxes and fees in the country, and the state's special cleaner-burning fuel blend and relatively isolated refining market are long-standing reasons its prices run above the national average, as the [U.S. Energy Information Administration](https://www.eia.gov/energyexplained/gasoline/regional-price-differences.php) explains.
 
 ## How the state found it
 
@@ -43,6 +43,8 @@ The case came out of the Division of Petroleum Market Oversight, a watchdog crea
 - [Office of Gov. Gavin Newsom: California sues Berkshire Hathaway subsidiaries](https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation/) (Dec. 1, 2026)
 - [Reuters via U.S. News: California sues Berkshire's Pilot unit for allegedly manipulating gas prices](https://money.usnews.com/investing/news/articles/2026-12-01/california-sues-berkshires-pilot-unit-for-allegedly-manipulating-gas-prices) (Dec. 1, 2026)
 - [Bloomberg Law: California sues Berkshire over alleged gas manipulation scheme](https://news.bloomberglaw.com/litigation/california-sues-berkshire-over-alleged-gas-manipulation-scheme) (Dec. 1, 2026)
+- [AP: Truck stop company Pilot drove up California gas prices, state says](https://apnews.com/article/california-pilot-truck-stop-gas-gasoline-prices-0fef3c36aa313ea2babf15330ce5c713) (Dec. 1, 2026)
+- [KCRA: California sues Berkshire Hathaway subsidiaries over gas prices (includes Pilot's full statement)](https://www.kcra.com/article/california-gas-price-manipulation-lawsuit/74580360) (Dec. 1, 2026)
 - [Quartz: California sues Berkshire's Pilot unit over gas price manipulation](https://qz.com/california-sues-berkshire-pilot-gas-price-manipulation-120126) (Dec. 1, 2026)
 
 Did you fill up in California that fall?
