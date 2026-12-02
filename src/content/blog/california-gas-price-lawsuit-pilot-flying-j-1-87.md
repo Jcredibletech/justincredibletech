@@ -12,7 +12,7 @@ imageCredit: "Eric Polk / CC BY-SA 4.0, via Wikimedia Commons (file photo, Hawai
 
 If you filled up in California in the fall of 2023, the state now says part of what you paid wasn't the market at work. **California sued Pilot Travel Centers, the Berkshire Hathaway-owned company behind Pilot and Flying J, on Tuesday, Dec. 1**, alleging its traders pushed Southern California wholesale gasoline as much as **$1.87 a gallon above the national benchmark** in September 2023.
 
-<video controls playsinline preload="metadata" src="/justincredibletech/videos/california-gas-price-lawsuit-pilot-flying-j-1-87-v2.mp4" poster="/justincredibletech/videos/california-gas-price-lawsuit-pilot-flying-j-1-87-v2.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/california-gas-price-lawsuit-pilot-flying-j-1-87-ep56.mp4" poster="/justincredibletech/videos/california-gas-price-lawsuit-pilot-flying-j-1-87-ep56.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
 
 ## What California alleges
 
