@@ -10,6 +10,8 @@ imageAlt: "A pink Spotify promotional booth with screens and staff inside a rail
 imageCredit: "Philafrenzy / CC BY-SA 4.0, via Wikimedia Commons (2015 file photo of a Spotify booth at King's Cross station; illustrative)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/spotify-wrapped-2026-bad-bunny-djo-top-lists.mp4" poster="/justincredibletech/videos/spotify-wrapped-2026-bad-bunny-djo-top-lists.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 **Spotify Wrapped 2026** went live on **Wednesday, Dec. 2**, and your group chats are about to fill up with top-five lists. Spotify says Wrapped is available to both Free and Premium users in nearly every market where it operates, inside the updated iOS and Android apps. The big headline from the yearly charts: **Bad Bunny** is Spotify's most-streamed artist in the world for a **record fifth time**.
 
 ## What happened
@@ -36,5 +38,7 @@ Spotify's [product post](https://newsroom.spotify.com/2026-12-02/2026-wrapped-us
 Wrapped is free marketing on a scale few apps can match. Spotify says more than 300 million people used last year's version, and every shared slide is a small ad for the service. That's why Apple Music, YouTube Music and others now ship their own year-end recaps. For artists, a spot on these lists can mean billboards, playlist placement and a bump in new listeners heading into the new year. For more app and gadget news, browse [JustinCredible Tech](/tech/), including our look at [record Black Friday online sales](/blog/black-friday-online-sales-record-13-1-billion/).
 
 **Sources:** [Spotify newsroom: top lists](https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/), [Spotify newsroom: Wrapped features](https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/), [AP](https://apnews.com/article/spotify-wrapped-2026-3e8fd244f060834e41fb3084fba0d0a8), [Billboard](https://www.billboard.com/music/music-news/2026-spotify-wrapped-bad-bunny-katseye-djo-list-1236392859/), [Consequence](https://consequence.net/2026/12/spotify-wrapped-2026-how-to-view/)
+
+*Video photos: Glenn Francis (CC BY-SA 4.0), Philafrenzy (CC BY-SA 4.0) and Comecoquito (CC0), via Wikimedia Commons.*
 
 **What was your No. 1 artist this year, and did it surprise you? Tell me on X.**

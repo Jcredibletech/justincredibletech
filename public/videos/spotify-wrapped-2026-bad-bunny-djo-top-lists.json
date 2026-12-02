@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/spotify-wrapped-2026-bad-bunny-djo-top-lists.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "split",
+  "style_auto": false,
+  "duration": 35.61,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 33.85,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.47,
+      "idx": 0,
+      "vis_end": 2.75,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.75,
+      "end": 11.45,
+      "idx": 1,
+      "vis_end": 11.73,
+      "start_vis": 2.75
+    },
+    {
+      "kind": "beat",
+      "start": 11.73,
+      "end": 21.31,
+      "idx": 2,
+      "vis_end": 21.59,
+      "start_vis": 11.73
+    },
+    {
+      "kind": "beat",
+      "start": 21.59,
+      "end": 27.26,
+      "idx": 3,
+      "vis_end": 27.54,
+      "start_vis": 21.59
+    },
+    {
+      "kind": "outro",
+      "start": 27.54,
+      "end": 33.25,
+      "idx": 4,
+      "vis_end": 33.85,
+      "start_vis": 27.54
+    }
+  ]
+}
