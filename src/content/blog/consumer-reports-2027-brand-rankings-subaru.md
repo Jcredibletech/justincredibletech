@@ -10,6 +10,8 @@ imageAlt: "Rear view of a bright blue Subaru Crosstrek Wilderness on display at 
 imageCredit: "Charles from Port Chester, New York / CC BY 2.0, via Wikimedia Commons (illustrative file photo, 2024 Subaru Crosstrek Wilderness)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/consumer-reports-2027-brand-rankings-subaru.mp4" poster="/justincredibletech/videos/consumer-reports-2027-brand-rankings-subaru.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 **Consumer Reports named Subaru the best overall car brand for the third year in a row in its 2027 Automotive Brand Report Card, released Dec. 3.** BMW finished second by less than a point, Genesis jumped to third, and Tesla climbed five spots to fifth, its best showing ever, according to [Yahoo Finance](https://finance.yahoo.com/markets/stocks/article/subaru-bmw-top-consumer-reports-auto-brands-again-tesla-notches-best-ever-finish-150000734.html) and [Automotive News](https://www.autonews.com/manufacturing/automakers/an-automakers-2026-consumer-reports-1203/).
 
 ## The top 10
