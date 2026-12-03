@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/jensen-huang-senate-hearing-nvidia-singapore-sales.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "split",
+  "style_auto": false,
+  "duration": 33.99,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 32.25,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.42,
+      "idx": 0,
+      "vis_end": 2.7,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.7,
+      "end": 12.77,
+      "idx": 1,
+      "vis_end": 13.05,
+      "start_vis": 2.7
+    },
+    {
+      "kind": "beat",
+      "start": 13.05,
+      "end": 20.52,
+      "idx": 2,
+      "vis_end": 20.8,
+      "start_vis": 13.05
+    },
+    {
+      "kind": "beat",
+      "start": 20.8,
+      "end": 26.11,
+      "idx": 3,
+      "vis_end": 26.39,
+      "start_vis": 20.8
+    },
+    {
+      "kind": "outro",
+      "start": 26.39,
+      "end": 31.65,
+      "idx": 4,
+      "vis_end": 32.25,
+      "start_vis": 26.39
+    }
+  ]
+}
