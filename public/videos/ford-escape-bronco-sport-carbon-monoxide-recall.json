@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/ford-escape-bronco-sport-carbon-monoxide-recall.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "classic",
+  "style_auto": false,
+  "duration": 35.05,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 33.33,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.41,
+      "idx": 0,
+      "vis_end": 2.69,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.69,
+      "end": 13.26,
+      "idx": 1,
+      "vis_end": 13.54,
+      "start_vis": 2.69
+    },
+    {
+      "kind": "beat",
+      "start": 13.54,
+      "end": 22.53,
+      "idx": 2,
+      "vis_end": 22.81,
+      "start_vis": 13.54
+    },
+    {
+      "kind": "beat",
+      "start": 22.81,
+      "end": 27.08,
+      "idx": 3,
+      "vis_end": 27.36,
+      "start_vis": 22.81
+    },
+    {
+      "kind": "outro",
+      "start": 27.36,
+      "end": 32.73,
+      "idx": 4,
+      "vis_end": 33.33,
+      "start_vis": 27.36
+    }
+  ]
+}
