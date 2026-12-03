@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/eu-electric-cars-outsell-petrol-full-year.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "clean",
+  "style_auto": false,
+  "duration": 35.49,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 33.7,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.37,
+      "idx": 0,
+      "vis_end": 2.65,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.65,
+      "end": 11.58,
+      "idx": 1,
+      "vis_end": 11.86,
+      "start_vis": 2.65
+    },
+    {
+      "kind": "beat",
+      "start": 11.86,
+      "end": 19.89,
+      "idx": 2,
+      "vis_end": 20.17,
+      "start_vis": 11.86
+    },
+    {
+      "kind": "beat",
+      "start": 20.17,
+      "end": 27.73,
+      "idx": 3,
+      "vis_end": 28.01,
+      "start_vis": 20.17
+    },
+    {
+      "kind": "outro",
+      "start": 28.01,
+      "end": 33.1,
+      "idx": 4,
+      "vis_end": 33.7,
+      "start_vis": 28.01
+    }
+  ]
+}
