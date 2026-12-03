@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/consumer-reports-2027-brand-rankings-subaru.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "card",
+  "style_auto": true,
+  "duration": 35.99,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 34.19,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.33,
+      "idx": 0,
+      "vis_end": 2.61,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.61,
+      "end": 13.85,
+      "idx": 1,
+      "vis_end": 14.13,
+      "start_vis": 2.61
+    },
+    {
+      "kind": "beat",
+      "start": 14.13,
+      "end": 21.62,
+      "idx": 2,
+      "vis_end": 21.9,
+      "start_vis": 14.13
+    },
+    {
+      "kind": "beat",
+      "start": 21.9,
+      "end": 28.41,
+      "idx": 3,
+      "vis_end": 28.69,
+      "start_vis": 21.9
+    },
+    {
+      "kind": "outro",
+      "start": 28.69,
+      "end": 33.59,
+      "idx": 4,
+      "vis_end": 34.19,
+      "start_vis": 28.69
+    }
+  ]
+}
