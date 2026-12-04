@@ -10,6 +10,8 @@ imageAlt: "A white Tesla Model Y with Chinese green license plates parked on a t
 imageCredit: "S5A-0043 / CC BY 2.0, via Wikimedia Commons (illustrative file photo, Shanghai, 2024)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/tesla-assisted-driving-china-partial-approval.mp4" poster="/justincredibletech/videos/tesla-assisted-driving-china-partial-approval.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 **Tesla on Friday, Dec. 4 began rolling out its most advanced driver-assistance software to owners in China, a long-awaited step that a company representative described as "partial approval" from regulators.** The China version of Full Self-Driving, sold there as "Tesla Assisted Driving," can now handle city streets, intersections and roundabouts under driver supervision on eligible cars, according to [Reuters](https://www.investing.com/news/stock-market-news/tesla-to-deliver-assisted-driving-upgrade-in-china-5066884), [Bloomberg](https://finance.yahoo.com/technology/articles/tesla-gets-partial-china-nod-105752635.html) and [Electrek](https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/).
 
 ## What Chinese owners get
@@ -21,7 +23,7 @@ According to Tesla China's website, as reported by Reuters and China's [National
 - Steer around obstacles in its lane and react to pedestrians, cyclists and other cars
 - Include Autopark and Summon features
 
-It's a one-time purchase of **64,000 yuan (about $9,600)**. Tesla also removed its cheaper 32,000-yuan Enhanced Autopilot package from its Chinese site. Activation for eligible cars comes in batches over **two to six weeks**. Some owners livestreamed their cars downloading the update on Douyin, Reuters reported.
+It's a one-time purchase of **64,000 yuan (about $9,600)**. For comparison, FSD (Supervised) in the U.S. is sold as a $99-a-month subscription, [Electrek](https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/) notes. Tesla also removed its cheaper 32,000-yuan Enhanced Autopilot package from its Chinese site. Activation for eligible cars comes in batches over **two to six weeks**. Some owners livestreamed their cars downloading the update on Douyin, Reuters reported.
 
 ## The fine print
 
