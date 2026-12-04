@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/youtube-tv-price-increase-89-99.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "classic",
+  "style_auto": false,
+  "duration": 35.18,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 33.39,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.51,
+      "idx": 0,
+      "vis_end": 2.79,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.79,
+      "end": 12.23,
+      "idx": 1,
+      "vis_end": 12.51,
+      "start_vis": 2.79
+    },
+    {
+      "kind": "beat",
+      "start": 12.51,
+      "end": 21.44,
+      "idx": 2,
+      "vis_end": 21.72,
+      "start_vis": 12.51
+    },
+    {
+      "kind": "beat",
+      "start": 21.72,
+      "end": 27.06,
+      "idx": 3,
+      "vis_end": 27.34,
+      "start_vis": 21.72
+    },
+    {
+      "kind": "outro",
+      "start": 27.34,
+      "end": 32.79,
+      "idx": 4,
+      "vis_end": 33.39,
+      "start_vis": 27.34
+    }
+  ]
+}
