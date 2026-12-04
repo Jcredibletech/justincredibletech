@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/tesla-assisted-driving-china-partial-approval.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "clean",
+  "style_auto": false,
+  "duration": 33.67,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 31.93,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.49,
+      "idx": 0,
+      "vis_end": 2.77,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.77,
+      "end": 10.55,
+      "idx": 1,
+      "vis_end": 10.83,
+      "start_vis": 2.77
+    },
+    {
+      "kind": "beat",
+      "start": 10.83,
+      "end": 18.01,
+      "idx": 2,
+      "vis_end": 18.29,
+      "start_vis": 10.83
+    },
+    {
+      "kind": "beat",
+      "start": 18.29,
+      "end": 25.28,
+      "idx": 3,
+      "vis_end": 25.56,
+      "start_vis": 18.29
+    },
+    {
+      "kind": "outro",
+      "start": 25.56,
+      "end": 31.33,
+      "idx": 4,
+      "vis_end": 31.93,
+      "start_vis": 25.56
+    }
+  ]
+}
