@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/nvidia-late-10-q-filing-first-since-2006-ep63.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "split",
+  "style_auto": false,
+  "duration": 33.88,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 32.09,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.39,
+      "idx": 0,
+      "vis_end": 2.67,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.67,
+      "end": 10.95,
+      "idx": 1,
+      "vis_end": 11.23,
+      "start_vis": 2.67
+    },
+    {
+      "kind": "beat",
+      "start": 11.23,
+      "end": 18.71,
+      "idx": 2,
+      "vis_end": 18.99,
+      "start_vis": 11.23
+    },
+    {
+      "kind": "beat",
+      "start": 18.99,
+      "end": 25.34,
+      "idx": 3,
+      "vis_end": 25.62,
+      "start_vis": 18.99
+    },
+    {
+      "kind": "outro",
+      "start": 25.62,
+      "end": 31.49,
+      "idx": 4,
+      "vis_end": 32.09,
+      "start_vis": 25.62
+    }
+  ]
+}
