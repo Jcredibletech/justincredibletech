@@ -10,7 +10,7 @@ imageAlt: "Nvidia's headquarters building in Santa Clara, California, with the N
 imageCredit: "Coolcaesar via Wikimedia Commons (CC BY-SA 4.0), file photo"
 ---
 
-<video controls playsinline preload="metadata" src="/justincredibletech/videos/nvidia-late-10-q-filing-first-since-2006.mp4" poster="/justincredibletech/videos/nvidia-late-10-q-filing-first-since-2006.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/nvidia-late-10-q-filing-first-since-2006-ep63.mp4" poster="/justincredibletech/videos/nvidia-late-10-q-filing-first-since-2006-ep63.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
 
 **Nvidia says its quarterly report will be late, the first time in 20 years the chipmaker has missed a quarterly filing deadline.** After the market closed on Friday, Dec. 4, Nvidia filed a [notice of late filing (Form 12b-25)](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm) with the Securities and Exchange Commission for its 10-Q covering the quarter that ended Oct. 25. [CNBC](https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html) reports it's Nvidia's first late quarterly filing since September 2006, and the [Associated Press](https://apnews.com/article/nvidia-jensen-huang-sec-deadline-missed-0c915a08f80750566fd90d8086f9e270) and [Axios](https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q) also reported the delay.
 
