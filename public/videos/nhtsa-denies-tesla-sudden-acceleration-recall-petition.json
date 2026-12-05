@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/nhtsa-denies-tesla-sudden-acceleration-recall-petition.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "card",
+  "style_auto": false,
+  "duration": 36.69,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 34.94,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.42,
+      "idx": 0,
+      "vis_end": 2.7,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.7,
+      "end": 10.76,
+      "idx": 1,
+      "vis_end": 11.04,
+      "start_vis": 2.7
+    },
+    {
+      "kind": "beat",
+      "start": 11.04,
+      "end": 22.26,
+      "idx": 2,
+      "vis_end": 22.54,
+      "start_vis": 11.04
+    },
+    {
+      "kind": "beat",
+      "start": 22.54,
+      "end": 28.08,
+      "idx": 3,
+      "vis_end": 28.36,
+      "start_vis": 22.54
+    },
+    {
+      "kind": "outro",
+      "start": 28.36,
+      "end": 34.34,
+      "idx": 4,
+      "vis_end": 34.94,
+      "start_vis": 28.36
+    }
+  ]
+}

@@ -10,6 +10,8 @@ imageAlt: "A red Tesla Model 3 parked at the curb on a cobblestone street next t
 imageCredit: "AuHaidhausen / CC BY 4.0, via Wikimedia Commons (illustrative)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/nhtsa-denies-tesla-sudden-acceleration-recall-petition.mp4" poster="/justincredibletech/videos/nhtsa-denies-tesla-sudden-acceleration-recall-petition.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 **The National Highway Traffic Safety Administration (NHTSA) has denied a petition asking it to investigate and recall an estimated 2.2 million Tesla vehicles over claims they can suddenly accelerate on their own.** The agency closed the petition, known as DP23002, on Dec. 4, 2026, and said its review pointed to driver error, such as pressing the accelerator instead of the brake, as the likely cause of the reported incidents, according to NHTSA's [closing summary](https://static.nhtsa.gov/odi/inv/2023/INCLA-DP23002-13233.pdf) and [Reuters](https://www.investing.com/news/stock-market-news/us-rejects-petition-seeking-recall-of-22-million-tesla-vehicles-over-acceleration-claims-5068929).
 
 ## What the petition claimed
