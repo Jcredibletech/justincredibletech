@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/house-vote-chinese-car-ban-connected-vehicle-security-act.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "clean",
+  "style_auto": false,
+  "duration": 34.1,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 32.4,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.42,
+      "idx": 0,
+      "vis_end": 2.7,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.7,
+      "end": 10.08,
+      "idx": 1,
+      "vis_end": 10.36,
+      "start_vis": 2.7
+    },
+    {
+      "kind": "beat",
+      "start": 10.36,
+      "end": 19.36,
+      "idx": 2,
+      "vis_end": 19.64,
+      "start_vis": 10.36
+    },
+    {
+      "kind": "beat",
+      "start": 19.64,
+      "end": 25.35,
+      "idx": 3,
+      "vis_end": 25.63,
+      "start_vis": 19.64
+    },
+    {
+      "kind": "outro",
+      "start": 25.63,
+      "end": 31.8,
+      "idx": 4,
+      "vis_end": 32.4,
+      "start_vis": 25.63
+    }
+  ]
+}
