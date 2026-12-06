@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/openai-anthropic-ai-models-found-encryption-weaknesses.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "classic",
+  "style_auto": false,
+  "duration": 34.66,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 32.93,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.34,
+      "idx": 0,
+      "vis_end": 2.62,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.62,
+      "end": 11.35,
+      "idx": 1,
+      "vis_end": 11.63,
+      "start_vis": 2.62
+    },
+    {
+      "kind": "beat",
+      "start": 11.63,
+      "end": 17.67,
+      "idx": 2,
+      "vis_end": 17.95,
+      "start_vis": 11.63
+    },
+    {
+      "kind": "beat",
+      "start": 17.95,
+      "end": 25.22,
+      "idx": 3,
+      "vis_end": 25.5,
+      "start_vis": 17.95
+    },
+    {
+      "kind": "outro",
+      "start": 25.5,
+      "end": 32.33,
+      "idx": 4,
+      "vis_end": 32.93,
+      "start_vis": 25.5
+    }
+  ]
+}
