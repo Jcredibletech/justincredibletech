@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/starlink-mini-99-tesla-owner-holiday-offer.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "split",
+  "style_auto": false,
+  "duration": 35.77,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 33.99,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.39,
+      "idx": 0,
+      "vis_end": 2.67,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.67,
+      "end": 9.36,
+      "idx": 1,
+      "vis_end": 9.64,
+      "start_vis": 2.67
+    },
+    {
+      "kind": "beat",
+      "start": 9.64,
+      "end": 18.99,
+      "idx": 2,
+      "vis_end": 19.27,
+      "start_vis": 9.64
+    },
+    {
+      "kind": "beat",
+      "start": 19.27,
+      "end": 26.31,
+      "idx": 3,
+      "vis_end": 26.59,
+      "start_vis": 19.27
+    },
+    {
+      "kind": "outro",
+      "start": 26.59,
+      "end": 33.39,
+      "idx": 4,
+      "vis_end": 33.99,
+      "start_vis": 26.59
+    }
+  ]
+}
