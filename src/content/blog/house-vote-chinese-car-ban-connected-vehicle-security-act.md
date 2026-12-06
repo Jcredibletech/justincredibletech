@@ -10,6 +10,8 @@ imageAlt: "A small white BYD Seagull hatchback parked in a row of cars"
 imageCredit: "User3204 / CC BY-SA 4.0, via Wikimedia Commons (illustrative: BYD Seagull, a low-cost Chinese EV not sold in the U.S.)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/house-vote-chinese-car-ban-connected-vehicle-security-act.mp4" poster="/justincredibletech/videos/house-vote-chinese-car-ban-connected-vehicle-security-act.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 **A bipartisan bill that would write a ban on Chinese-made and Chinese-linked cars into federal law is headed for a House vote during the week of Dec. 7, 2026.** H.R. 8730, the Connected Vehicle Security Act of 2026, is sponsored by Michigan Reps. John Moolenaar (R) and Debbie Dingell (D), and House leaders listed it under "suspension of the rules," according to [The Auto Wire](https://theautowire.com/2026/12/04/chinese-car-ban-house-vote-hr-8730/) and [Roll Call](https://rollcall.com/2026/12/03/more-tweaks-to-chinese-car-ban-bill-boost-prospects-for-passage). That fast-track process allows no amendments and requires a two-thirds vote to pass.
 
 ## What the bill would do
