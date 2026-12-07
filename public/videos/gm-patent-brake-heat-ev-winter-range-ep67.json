@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/gm-patent-brake-heat-ev-winter-range-ep67.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "card",
+  "style_auto": false,
+  "duration": 33.44,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 31.72,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.53,
+      "idx": 0,
+      "vis_end": 2.81,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.81,
+      "end": 8.25,
+      "idx": 1,
+      "vis_end": 8.53,
+      "start_vis": 2.81
+    },
+    {
+      "kind": "beat",
+      "start": 8.53,
+      "end": 16.25,
+      "idx": 2,
+      "vis_end": 16.53,
+      "start_vis": 8.53
+    },
+    {
+      "kind": "beat",
+      "start": 16.53,
+      "end": 24.37,
+      "idx": 3,
+      "vis_end": 24.65,
+      "start_vis": 16.53
+    },
+    {
+      "kind": "outro",
+      "start": 24.65,
+      "end": 31.12,
+      "idx": 4,
+      "vis_end": 31.72,
+      "start_vis": 24.65
+    }
+  ]
+}
