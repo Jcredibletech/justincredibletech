@@ -10,6 +10,8 @@ imageAlt: "Tesla's Gigafactory Texas building under construction near Austin, wi
 imageCredit: "Larry D. Moore / CC BY 4.0, via Wikimedia Commons (Gigafactory Texas, February 2022; file photo)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/update-tesla-spacex-end-merger-talks.mp4" poster="/justincredibletech/videos/update-tesla-spacex-end-merger-talks.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 *This is an update to our November 30 story, [Update: Tesla and SpaceX Merger Talks Advance Toward a Possible Deal by Year-End, WSJ Reports](/blog/update-tesla-spacex-merger-talks-advance/).*
 
 **Tesla** and **SpaceX** have called off talks about combining the two Elon Musk-led companies. In a [Form 8-K filed Monday, Dec. 7, 2026](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm), Tesla said the special committees of both boards "have been unable to reach agreement on the terms, including among other things, with respect to valuation," and that "the companies have terminated discussions regarding a potential business combination."
