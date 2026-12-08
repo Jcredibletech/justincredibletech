@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/tesla-fsd-china-debut-21-takeovers.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "split",
+  "style_auto": false,
+  "duration": 33.57,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 31.84,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.34,
+      "idx": 0,
+      "vis_end": 2.62,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.62,
+      "end": 9.35,
+      "idx": 1,
+      "vis_end": 9.63,
+      "start_vis": 2.62
+    },
+    {
+      "kind": "beat",
+      "start": 9.63,
+      "end": 18.08,
+      "idx": 2,
+      "vis_end": 18.36,
+      "start_vis": 9.63
+    },
+    {
+      "kind": "beat",
+      "start": 18.36,
+      "end": 24.86,
+      "idx": 3,
+      "vis_end": 25.14,
+      "start_vis": 18.36
+    },
+    {
+      "kind": "outro",
+      "start": 25.14,
+      "end": 31.24,
+      "idx": 4,
+      "vis_end": 31.84,
+      "start_vis": 25.14
+    }
+  ]
+}
