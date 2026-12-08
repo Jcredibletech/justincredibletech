@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/ai-data-centers-memory-chips-raise-car-costs.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "card",
+  "style_auto": false,
+  "duration": 33.08,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 31.29,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.38,
+      "idx": 0,
+      "vis_end": 2.66,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.66,
+      "end": 10.88,
+      "idx": 1,
+      "vis_end": 11.16,
+      "start_vis": 2.66
+    },
+    {
+      "kind": "beat",
+      "start": 11.16,
+      "end": 17.8,
+      "idx": 2,
+      "vis_end": 18.08,
+      "start_vis": 11.16
+    },
+    {
+      "kind": "beat",
+      "start": 18.08,
+      "end": 23.36,
+      "idx": 3,
+      "vis_end": 23.64,
+      "start_vis": 18.08
+    },
+    {
+      "kind": "outro",
+      "start": 23.64,
+      "end": 30.69,
+      "idx": 4,
+      "vis_end": 31.29,
+      "start_vis": 23.64
+    }
+  ]
+}
