@@ -10,6 +10,8 @@ imageAlt: "Two green DDR computer memory modules with black Micron chips laid ne
 imageCredit: "Mixabest (public domain), via Wikimedia Commons (Micron DDR memory modules; illustrative)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/ai-data-centers-memory-chips-raise-car-costs.mp4" poster="/justincredibletech/videos/ai-data-centers-memory-chips-raise-car-costs.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 The AI boom is starting to show up in car prices. Competition with **AI data centers** for memory chips will add roughly **$300 to the average cost of a new vehicle in 2027**, according to a projection from automotive data firm **Mobility Global** reported **Tuesday, Dec. 8, 2026** by the Wall Street Journal and summarized by [Tom's Hardware](https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-will-add-an-average-of-usd300-to-the-cost-of-new-cars-next-year-automakers-spending-hundreds-of-millions-of-dollars-scrambling-to-source-semiconductors-and-dram) and [AI Weekly](https://aiweekly.co/alerts/mobility-global-ai-chip-demand-to-add-300-to-2027-car-cost).
 
 ## What happened
