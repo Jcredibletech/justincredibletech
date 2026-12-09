@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/principal-401k-outage-six-days-offline.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "classic",
+  "style_auto": false,
+  "duration": 36.48,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 34.74,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.19,
+      "idx": 0,
+      "vis_end": 2.47,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.47,
+      "end": 10.93,
+      "idx": 1,
+      "vis_end": 11.21,
+      "start_vis": 2.47
+    },
+    {
+      "kind": "beat",
+      "start": 11.21,
+      "end": 20.23,
+      "idx": 2,
+      "vis_end": 20.51,
+      "start_vis": 11.21
+    },
+    {
+      "kind": "beat",
+      "start": 20.51,
+      "end": 27.77,
+      "idx": 3,
+      "vis_end": 28.05,
+      "start_vis": 20.51
+    },
+    {
+      "kind": "outro",
+      "start": 28.05,
+      "end": 34.14,
+      "idx": 4,
+      "vis_end": 34.74,
+      "start_vis": 28.05
+    }
+  ]
+}
