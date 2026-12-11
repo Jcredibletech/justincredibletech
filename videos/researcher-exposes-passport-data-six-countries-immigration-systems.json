@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/researcher-exposes-passport-data-six-countries-immigration-systems.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "card",
+  "style_auto": false,
+  "duration": 35.47,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 33.73,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.46,
+      "idx": 0,
+      "vis_end": 2.74,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.74,
+      "end": 11.54,
+      "idx": 1,
+      "vis_end": 11.82,
+      "start_vis": 2.74
+    },
+    {
+      "kind": "beat",
+      "start": 11.82,
+      "end": 22.44,
+      "idx": 2,
+      "vis_end": 22.72,
+      "start_vis": 11.82
+    },
+    {
+      "kind": "beat",
+      "start": 22.72,
+      "end": 26.47,
+      "idx": 3,
+      "vis_end": 26.75,
+      "start_vis": 22.72
+    },
+    {
+      "kind": "outro",
+      "start": 26.75,
+      "end": 33.13,
+      "idx": 4,
+      "vis_end": 33.73,
+      "start_vis": 26.75
+    }
+  ]
+}
