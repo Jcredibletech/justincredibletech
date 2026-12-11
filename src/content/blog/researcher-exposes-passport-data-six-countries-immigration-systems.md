@@ -10,6 +10,8 @@ imageAlt: "The green cover of a Nigerian passport with the ECOWAS emblem and the
 imageCredit: "Em-mustapha / CC BY-SA 4.0, via Wikimedia Commons (illustrative)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/researcher-exposes-passport-data-six-countries-immigration-systems.mp4" poster="/justincredibletech/videos/researcher-exposes-passport-data-six-countries-immigration-systems.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 A security researcher says he found holes in the border systems of six countries that let him see millions of passport and visa records, including documents that appear to belong to royals, world leaders and tech executives.
 
 ## What happened
