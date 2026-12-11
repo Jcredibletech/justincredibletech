@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/swiss-re-waymo-study-220-million-miles-fewer-claims.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "clean",
+  "style_auto": false,
+  "duration": 35.07,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 33.28,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.44,
+      "idx": 0,
+      "vis_end": 2.72,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.72,
+      "end": 9.4,
+      "idx": 1,
+      "vis_end": 9.68,
+      "start_vis": 2.72
+    },
+    {
+      "kind": "beat",
+      "start": 9.68,
+      "end": 19.76,
+      "idx": 2,
+      "vis_end": 20.04,
+      "start_vis": 9.68
+    },
+    {
+      "kind": "beat",
+      "start": 20.04,
+      "end": 26.46,
+      "idx": 3,
+      "vis_end": 26.74,
+      "start_vis": 20.04
+    },
+    {
+      "kind": "outro",
+      "start": 26.74,
+      "end": 32.68,
+      "idx": 4,
+      "vis_end": 33.28,
+      "start_vis": 26.74
+    }
+  ]
+}

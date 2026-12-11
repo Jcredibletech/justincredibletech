@@ -10,6 +10,8 @@ imageAlt: "A white Waymo Jaguar I-Pace with roof-mounted sensors driving on a Sa
 imageCredit: "Dllu / CC BY 4.0, via Wikimedia Commons (file photo, 2023)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/swiss-re-waymo-study-220-million-miles-fewer-claims.mp4" poster="/justincredibletech/videos/swiss-re-waymo-study-220-million-miles-fewer-claims.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 How do you measure whether a robotaxi is a better driver than a person? Reinsurer **Swiss Re** answered with the same tool insurers use on the rest of us: claims. Its new study, released **Dec. 10, 2026**, says Waymo's driverless cars generated far fewer liability claims than human drivers.
 
 ## What happened
