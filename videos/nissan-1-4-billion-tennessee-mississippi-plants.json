@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/nissan-1-4-billion-tennessee-mississippi-plants.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "clean",
+  "style_auto": true,
+  "duration": 35.48,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 33.74,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.16,
+      "idx": 0,
+      "vis_end": 2.44,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.44,
+      "end": 11.17,
+      "idx": 1,
+      "vis_end": 11.45,
+      "start_vis": 2.44
+    },
+    {
+      "kind": "beat",
+      "start": 11.45,
+      "end": 19.43,
+      "idx": 2,
+      "vis_end": 19.71,
+      "start_vis": 11.45
+    },
+    {
+      "kind": "beat",
+      "start": 19.71,
+      "end": 26.65,
+      "idx": 3,
+      "vis_end": 26.93,
+      "start_vis": 19.71
+    },
+    {
+      "kind": "outro",
+      "start": 26.93,
+      "end": 33.14,
+      "idx": 4,
+      "vis_end": 33.74,
+      "start_vis": 26.93
+    }
+  ]
+}
