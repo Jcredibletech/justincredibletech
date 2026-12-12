@@ -10,6 +10,8 @@ imageAlt: "A silver Nissan Rogue SUV parked outdoors, front three-quarter view"
 imageCredit: "Elise240SX / CC BY-SA 4.0, via Wikimedia Commons (illustrative; a Smyrna-built 2016 Rogue)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/nissan-1-4-billion-tennessee-mississippi-plants.mp4" poster="/justincredibletech/videos/nissan-1-4-billion-tennessee-mississippi-plants.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 Nissan is putting more money into building cars in the South. On **Friday, Dec. 11, 2026**, the automaker announced a **$1.4 billion** investment in its U.S. plants through **2030**, split between Tennessee and Mississippi, according to [Nissan](https://usa.nissannews.com/en-US/releases/nissan-invests-one-point-four-billion-in-us-manufacturing-to-power-next-generation-suvs-trucks-and-hybrids) and [CNBC](https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html).
 
 ## What happened
