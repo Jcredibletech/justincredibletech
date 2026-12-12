@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/tesla-holiday-update-2026-grok-texts.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "split",
+  "style_auto": false,
+  "duration": 33.95,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 32.22,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.35,
+      "idx": 0,
+      "vis_end": 2.63,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.63,
+      "end": 10.56,
+      "idx": 1,
+      "vis_end": 10.84,
+      "start_vis": 2.63
+    },
+    {
+      "kind": "beat",
+      "start": 10.84,
+      "end": 18.92,
+      "idx": 2,
+      "vis_end": 19.2,
+      "start_vis": 10.84
+    },
+    {
+      "kind": "beat",
+      "start": 19.2,
+      "end": 25.33,
+      "idx": 3,
+      "vis_end": 25.61,
+      "start_vis": 19.2
+    },
+    {
+      "kind": "outro",
+      "start": 25.61,
+      "end": 31.62,
+      "idx": 4,
+      "vis_end": 32.22,
+      "start_vis": 25.61
+    }
+  ]
+}
