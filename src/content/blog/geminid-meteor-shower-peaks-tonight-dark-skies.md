@@ -10,6 +10,8 @@ imageAlt: "A meteor streaks across a star-filled night sky above a small white c
 imageCredit: "Drashokk / CC BY-SA 4.0, via Wikimedia Commons (file photo: a Geminid meteor in December 2018)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/geminid-meteor-shower-peaks-tonight-dark-skies.mp4" poster="/justincredibletech/videos/geminid-meteor-shower-peaks-tonight-dark-skies.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 If you have clear skies tonight, look up. The **Geminid meteor shower**, which NASA calls the strongest annual meteor shower, peaks the night of **Sunday, Dec. 13, into Monday morning, Dec. 14, 2026**. A thin crescent Moon sets around **9 p.m.**, leaving dark skies for the rest of the night, according to [NASA](https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/) and [Sky & Telescope](https://skyandtelescope.org/astronomy-news/geminid-joy-terrific-timing-for-years-richest-meteor-shower/).
 
 ## What to expect
