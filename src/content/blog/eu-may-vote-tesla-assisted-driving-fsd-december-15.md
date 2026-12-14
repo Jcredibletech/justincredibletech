@@ -1,6 +1,6 @@
 ---
 title: "EU Countries May Vote Dec. 15 on Tesla's Supervised 'Assisted Driving' System"
-description: "An EU vehicle committee may vote Monday, Dec. 15, 2026 on EU-wide approval of Tesla Assisted Driving, the European version of FSD (Supervised)."
+description: "An EU vehicle committee may vote Tuesday, Dec. 15, 2026 on EU-wide approval of Tesla Assisted Driving, the European version of FSD (Supervised)."
 pubDate: 2026-12-13
 section: "ev"
 tags: ["Tesla", "FSD", "Europe", "Driver assistance", "Self-driving"]
@@ -12,7 +12,7 @@ imageCredit: "S5A-0043 / CC BY 4.0, via Wikimedia Commons (illustrative: Tesla M
 
 <video controls playsinline preload="metadata" src="/justincredibletech/videos/eu-may-vote-tesla-assisted-driving-fsd-december-15.mp4" poster="/justincredibletech/videos/eu-may-vote-tesla-assisted-driving-fsd-december-15.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
 
-Tesla's driver-assistance software could be one step from approval across the European Union. On **Monday, Dec. 15, 2026**, the EU's Technical Committee on Motor Vehicles (TCMV) is set to take up a draft decision letting the Netherlands grant EU-wide approval for **Tesla Assisted Driving**, the European name for what Tesla sells in the U.S. as Full Self-Driving (Supervised). The agenda lists the item "with possible vote," so a decision is not guaranteed, [Electrek](https://electrek.co/2026/11/25/eu-delays-tesla-fsd-vote-december-15-tcmv/) and [Reuters](https://uk.finance.yahoo.com/news/germany-expects-eu-agreement-tesla-150638584.html) report.
+Tesla's driver-assistance software could be one step from approval across the European Union. On **Tuesday, Dec. 15, 2026**, the EU's Technical Committee on Motor Vehicles (TCMV) is set to take up a draft decision letting the Netherlands grant EU-wide approval for **Tesla Assisted Driving**, the European name for what Tesla sells in the U.S. as Full Self-Driving (Supervised). The agenda lists the item "with possible vote," so a decision is not guaranteed, [Electrek](https://electrek.co/2026/11/25/eu-delays-tesla-fsd-vote-december-15-tcmv/) and [Reuters](https://uk.finance.yahoo.com/news/germany-expects-eu-agreement-tesla-150638584.html) report.
 
 ## How we got here
 
