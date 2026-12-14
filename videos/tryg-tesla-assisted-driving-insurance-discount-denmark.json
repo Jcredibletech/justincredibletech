@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/tryg-tesla-assisted-driving-insurance-discount-denmark.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "card",
+  "style_auto": false,
+  "duration": 36.26,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 34.48,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.5,
+      "idx": 0,
+      "vis_end": 2.78,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.78,
+      "end": 9.05,
+      "idx": 1,
+      "vis_end": 9.33,
+      "start_vis": 2.78
+    },
+    {
+      "kind": "beat",
+      "start": 9.33,
+      "end": 16.06,
+      "idx": 2,
+      "vis_end": 16.34,
+      "start_vis": 9.33
+    },
+    {
+      "kind": "beat",
+      "start": 16.34,
+      "end": 27.03,
+      "idx": 3,
+      "vis_end": 27.31,
+      "start_vis": 16.34
+    },
+    {
+      "kind": "outro",
+      "start": 27.31,
+      "end": 33.88,
+      "idx": 4,
+      "vis_end": 34.48,
+      "start_vis": 27.31
+    }
+  ]
+}
