@@ -16,7 +16,7 @@ A failure inside **Microsoft Azure Storage** knocked out a long list of cloud se
 
 ## What broke
 
-Microsoft says that starting at about **17:30 UTC (11:30 a.m. Central)**, "a subset of Azure Storage infrastructure across multiple regions" became unavailable. Because so much of Azure sits on top of that storage layer, the problem spread. Microsoft's impact statement named Virtual Machines, Virtual Machine Scale Sets, Key Vault, Azure SQL Database, App Service web apps, Container Registry and Azure Data Explorer, and the status page also flagged services such as Cosmos DB, Logic Apps and Service Bus. Customers saw timeouts, connection errors and resources that would not load.
+Microsoft's first status update said that starting at about **17:30 UTC (11:30 a.m. Central)**, "a subset of Azure Storage infrastructure across multiple regions" became unavailable. Because so much of Azure sits on top of that storage layer, the problem spread. Microsoft's impact statement named Virtual Machines, Virtual Machine Scale Sets, Key Vault, Azure SQL Database, App Service web apps, Container Registry and Azure Data Explorer, and the status page also flagged services such as Cosmos DB, Logic Apps and Service Bus. Customers saw timeouts, connection errors and resources that would not load.
 
 The Register reported that at 22:00 UTC at least a dozen services were listed as inaccessible and that every Azure location outside China was affected.
 
@@ -28,14 +28,16 @@ Microsoft said its initial analysis found **no evidence of a cybersecurity event
 
 ## Recovery
 
-Microsoft said it validated a fix that restores the Host Agent without rebooting servers and began rolling it out in parallel. In an update posted at 00:50 UTC on Dec. 14 (6:50 p.m. Central on Sunday), it reported "strong signs of recovery," with about half of impacted virtual machines recovered in the previous 45 minutes and steady improvement for SQL Database and MySQL. Some storage clusters still needed manual recovery. Earlier, Microsoft had cautioned that full recovery would take "at least three hours" and called that a preliminary estimate. Check [Azure status](https://azure.status.microsoft/en-us/status) for the latest.
+**Update, Dec. 14:** Microsoft now lists the incident as **mitigated**. Its status history summary says the trouble ran from about **17:20 UTC on Dec. 13 to 04:30 UTC on Dec. 14** (about 11:20 a.m. Sunday to 10:30 p.m. Sunday Central), roughly 11 hours, and hit "a subset of storage clusters within impacted regions, rather than all Azure Storage resources in those regions."
+
+According to that timeline, Microsoft paused deployment activity at 19:20 UTC, after which the rate of new server failures stabilized. It validated a recovery procedure at 20:11 UTC that cleared the agent's internal state and restarted it without a full reboot, but "challenges with recovery tooling and permissions" slowed automation at first. By 00:28 UTC on Dec. 14 about **97.8% of affected storage nodes** had been restored, and the fix reached the remaining infrastructure at 04:30 UTC. Microsoft says it "stopped the activity associated with triggering these failures," but its investigation into "the precise change and underlying mechanism" behind the memory corruption is still ongoing. It says a preliminary post-incident review will be shared within 72 hours of full mitigation. See [Microsoft's status history entry (tracking ID YG6T-SK8)](https://azure.status.microsoft/en-us/status/history/?trackingId=YG6T-SK8).
 
 ## Why it matters
 
-Most people never log in to Azure, but plenty of the apps, websites and work tools they use run on it. When a shared layer like storage fails, the trouble shows up far from Microsoft as slow logins, failed uploads or apps that just spin. Microsoft usually publishes a post-incident review after major outages, which should name the change behind this one.
+Most people never log in to Azure, but plenty of the apps, websites and work tools they use run on it. When a shared layer like storage fails, the trouble shows up far from Microsoft as slow logins, failed uploads or apps that just spin. Microsoft's preliminary review, due within 72 hours of mitigation, may name the change behind this one.
 
 More tech news on [JustinCredible Tech](/tech/).
 
-**Sources:** [Microsoft Azure status](https://azure.status.microsoft/en-us/status), [The Register](https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267), [Fathom](https://www.fathom.news/azure-outage/)
+**Sources:** [Microsoft Azure status](https://azure.status.microsoft/en-us/status), [Azure status history](https://azure.status.microsoft/en-us/status/history/?trackingId=YG6T-SK8), [IT Pro](https://www.itpro.com/workplace-technology/microsoft/microsoft-outage-what-we-know-so-far-as-agent-memory-corruption-sparks-lengthy-azure-storage-disruption), [The Register](https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267), [Fathom](https://www.fathom.news/azure-outage/)
 
 **Did Sunday's outage hit any of your work apps? Tell me which ones on X.**
