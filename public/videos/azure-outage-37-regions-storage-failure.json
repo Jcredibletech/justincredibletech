@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/azure-outage-37-regions-storage-failure.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "split",
+  "style_auto": false,
+  "duration": 35.9,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 34.15,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.4,
+      "idx": 0,
+      "vis_end": 2.68,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.68,
+      "end": 11.24,
+      "idx": 1,
+      "vis_end": 11.52,
+      "start_vis": 2.68
+    },
+    {
+      "kind": "beat",
+      "start": 11.52,
+      "end": 20.79,
+      "idx": 2,
+      "vis_end": 21.07,
+      "start_vis": 11.52
+    },
+    {
+      "kind": "beat",
+      "start": 21.07,
+      "end": 27.64,
+      "idx": 3,
+      "vis_end": 27.92,
+      "start_vis": 21.07
+    },
+    {
+      "kind": "outro",
+      "start": 27.92,
+      "end": 33.55,
+      "idx": 4,
+      "vis_end": 34.15,
+      "start_vis": 27.92
+    }
+  ]
+}
