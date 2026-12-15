@@ -10,6 +10,8 @@ imageAlt: "A white Tesla Model Y with German license plates parked on a gravel l
 imageCredit: "Alexander Migl / CC BY-SA 4.0, via Wikimedia Commons (illustrative: a 2025 Tesla Model Y at MYLE Festival in Germany)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/update-eu-countries-vote-approve-tesla-assisted-driving.mp4" poster="/justincredibletech/videos/update-eu-countries-vote-approve-tesla-assisted-driving.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 *This is an update to our December 13 story, [EU Countries May Vote Dec. 15 on Tesla's Supervised 'Assisted Driving' System](/blog/eu-may-vote-tesla-assisted-driving-fsd-december-15/).*
 
 The vote happened, and it passed. On **Tuesday, Dec. 15, 2026**, a qualified majority of EU member states backed EU-wide approval of **Tesla Assisted Driving**, the European version of what Tesla sells in the U.S. as Full Self-Driving (Supervised). European Commission spokesperson Siobhan McGarry confirmed the result to [Anadolu](https://www.aa.com.tr/en/europe/eu-member-states-approve-teslas-assisted-driving-software/4160175), and Tesla announced it on X, as reported by [Euronews](https://www.euronews.com/2026/12/15/tesla-gets-green-light-for-assisted-driving-in-all-27-eu-countries) and [Electrek](https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/).

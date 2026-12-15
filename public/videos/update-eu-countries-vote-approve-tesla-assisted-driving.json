@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/update-eu-countries-vote-approve-tesla-assisted-driving.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "clean",
+  "style_auto": false,
+  "duration": 35.19,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 33.39,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.5,
+      "idx": 0,
+      "vis_end": 2.78,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.78,
+      "end": 10.18,
+      "idx": 1,
+      "vis_end": 10.46,
+      "start_vis": 2.78
+    },
+    {
+      "kind": "beat",
+      "start": 10.46,
+      "end": 19.45,
+      "idx": 2,
+      "vis_end": 19.73,
+      "start_vis": 10.46
+    },
+    {
+      "kind": "beat",
+      "start": 19.73,
+      "end": 26.25,
+      "idx": 3,
+      "vis_end": 26.53,
+      "start_vis": 19.73
+    },
+    {
+      "kind": "outro",
+      "start": 26.53,
+      "end": 32.79,
+      "idx": 4,
+      "vis_end": 33.39,
+      "start_vis": 26.53
+    }
+  ]
+}
