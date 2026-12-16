@@ -10,6 +10,8 @@ imageAlt: "A white 2025 Tesla Model Y parked inside a bright Tesla showroom"
 imageCredit: "Daniel Lu (User:dllu) / CC BY-SA 4.0, via Wikimedia Commons (2025 Tesla Model Y at Santana Row, San Jose, California; illustrative)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/tesla-applies-california-driverless-testing-permit.mp4" poster="/justincredibletech/videos/tesla-applies-california-driverless-testing-permit.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 **Tesla** has applied for a permit to test fully driverless vehicles on public roads in **California**, the state's Department of Motor Vehicles said Wednesday, Dec. 16, 2026. The DMV says it is reviewing the application, first reported by Bloomberg and confirmed by [Reuters](https://www.streetinsider.com/Reuters/Tesla+seeks+driverless+vehicle+testing+permit+in+California%2C+Bloomberg+News+reports/27483495.html), [Electrek](https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/) and [Electric Vehicles](https://eletric-vehicles.com/tesla/tesla-seeks-california-permit-to-test-robotaxis-without-drivers-report/). Tesla did not immediately comment to Reuters.
 
 ## What the permit would and wouldn't allow
@@ -39,5 +41,7 @@ The DMV hasn't said when it will decide. Even with approval, Tesla would still n
 More on [JustinCredible EV](/ev/).
 
 **Sources:** [Reuters via StreetInsider](https://www.streetinsider.com/Reuters/Tesla+seeks+driverless+vehicle+testing+permit+in+California%2C+Bloomberg+News+reports/27483495.html), [Electrek](https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/), [Electric Vehicles](https://eletric-vehicles.com/tesla/tesla-seeks-california-permit-to-test-robotaxis-without-drivers-report/), [California DMV driverless testing permits](https://www.dmv.ca.gov/portal/vehicle-industry-services/autonomous-vehicles/autonomous-vehicle-testing-permit-holders/)
+
+*Video photos: Daniel Lu (CC BY-SA 4.0) and Dllu (CC BY 4.0), via Wikimedia Commons; illustrative.*
 
 **Would you ride in a Tesla with no one in the driver's seat? Tell me on X.**
