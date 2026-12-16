@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/rivian-r2-premium-51990-cheaper-more-range.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "split",
+  "style_auto": false,
+  "duration": 37.27,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 35.48,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.44,
+      "idx": 0,
+      "vis_end": 2.72,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.72,
+      "end": 12.64,
+      "idx": 1,
+      "vis_end": 12.92,
+      "start_vis": 2.72
+    },
+    {
+      "kind": "beat",
+      "start": 12.92,
+      "end": 19.93,
+      "idx": 2,
+      "vis_end": 20.21,
+      "start_vis": 12.92
+    },
+    {
+      "kind": "beat",
+      "start": 20.21,
+      "end": 28.39,
+      "idx": 3,
+      "vis_end": 28.67,
+      "start_vis": 20.21
+    },
+    {
+      "kind": "outro",
+      "start": 28.67,
+      "end": 34.88,
+      "idx": 4,
+      "vis_end": 35.48,
+      "start_vis": 28.67
+    }
+  ]
+}
