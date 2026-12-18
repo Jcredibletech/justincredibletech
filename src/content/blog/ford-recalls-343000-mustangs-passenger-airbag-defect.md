@@ -10,6 +10,8 @@ imageAlt: "Front three-quarter view of a 2019 Ford Mustang GT 5.0 coupe parked o
 imageCredit: "Vauxford / CC BY-SA 4.0, via Wikimedia Commons (file photo: 2019 Ford Mustang GT)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/ford-recalls-343000-mustangs-passenger-airbag-defect.mp4" poster="/justincredibletech/videos/ford-recalls-343000-mustangs-passenger-airbag-defect.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 **Ford Motor Company** is recalling **343,122 Mustang** vehicles in the United States from the **2018 through 2023** model years because the front passenger airbag may not deploy properly in a crash, the **National Highway Traffic Safety Administration (NHTSA)** announced on **Friday, Dec. 18, 2026**. The safety action—listed as **NHTSA campaign 26V814000** and **Ford recall 26S90**—was reported by [Reuters via Investing.com](https://www.investing.com/news/stock-market-news/ford-recalls-more-than-343100-mustangs-in-the-us-over-airbag-deployment-issue-nhtsa-says-5094456) and [MarketWatch](https://www.marketwatch.com/story/ford-recalls-more-than-343-000-mustang-vehicles-over-faulty-airbags-cf8553af).
 
 ## What is wrong

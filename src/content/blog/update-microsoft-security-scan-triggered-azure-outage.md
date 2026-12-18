@@ -10,6 +10,8 @@ imageAlt: "Building 92 on Microsoft's corporate campus in Redmond, Washington, f
 imageCredit: "Coolcaesar / CC BY-SA 4.0, via Wikimedia Commons (file photo: Microsoft Building 92, Redmond)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/update-microsoft-security-scan-triggered-azure-outage.mp4" poster="/justincredibletech/videos/update-microsoft-security-scan-triggered-azure-outage.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 *This is an update to our December 13 story, [Azure Outage: Storage Failure Hits Services in 37 Regions; Microsoft Points to a Recent Change](/blog/azure-outage-37-regions-storage-failure/).*
 
 **Microsoft** says an internal security scan it ran on **Sunday, Dec. 13, 2026**, triggered a dormant software bug inside **Azure Storage**, setting off the multi-region cloud outage that disrupted airlines, business apps and school software around the world. In its post-incident update reported by [GeekWire](https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/), [SecurityWeek](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/) and [Microsoft's Azure status history (tracking ID YG6T-SK8)](https://azure.status.microsoft/en-us/status/history/?trackingid=YG6T-SK8), the company confirmed there was no malicious activity or cyberattack.

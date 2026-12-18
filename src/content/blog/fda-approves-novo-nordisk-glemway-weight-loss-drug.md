@@ -10,6 +10,8 @@ imageAlt: "Modern white curved facade of Novo Nordisk's NN1 headquarters buildin
 imageCredit: "Toxophilus / CC BY-SA 4.0, via Wikimedia Commons (file photo: Novo Nordisk headquarters, Bagsvaerd)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/fda-approves-novo-nordisk-glemway-weight-loss-drug.mp4" poster="/justincredibletech/videos/fda-approves-novo-nordisk-glemway-weight-loss-drug.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 The **U.S. Food and Drug Administration (FDA)** approved **Glemway** on **Thursday, Dec. 17, 2026**, clearing **Novo Nordisk's** once-weekly injection as the first fixed-dose weight-management medication combining a **GLP-1 receptor agonist (semaglutide)** with an **amylin analog (cagrilintide)**. The approval—announced by the [FDA](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance) and [Novo Nordisk](https://www.novonordisk-us.com/media/press-releases/fda-approves-glemway-obesity.html) and reported by [CNBC](https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html) and [ABC News](https://abcnews.com/Health/fda-approves-novo-nordisks-generation-combination-glp-1/story?id=139015329)—covers adults with obesity, or adults with overweight and at least one weight-related health condition, alongside diet and exercise.
 
 ## What the Phase 3 clinical trials showed
