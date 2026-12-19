@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/ford-recalls-343000-mustangs-passenger-airbag-defect.mp4",
+  "voice": "elevenlabs:ford-recalls-343000-mustangs-passenger-airbag-defect",
+  "rate": "n/a",
+  "style": "card",
+  "style_auto": false,
+  "duration": 33.06,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 31.28,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.48,
+      "idx": 0,
+      "vis_end": 2.76,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.76,
+      "end": 9.75,
+      "idx": 1,
+      "vis_end": 10.03,
+      "start_vis": 2.76
+    },
+    {
+      "kind": "beat",
+      "start": 10.03,
+      "end": 16.94,
+      "idx": 2,
+      "vis_end": 17.22,
+      "start_vis": 10.03
+    },
+    {
+      "kind": "beat",
+      "start": 17.22,
+      "end": 24.22,
+      "idx": 3,
+      "vis_end": 24.5,
+      "start_vis": 17.22
+    },
+    {
+      "kind": "outro",
+      "start": 24.5,
+      "end": 30.68,
+      "idx": 4,
+      "vis_end": 31.28,
+      "start_vis": 24.5
+    }
+  ]
+}

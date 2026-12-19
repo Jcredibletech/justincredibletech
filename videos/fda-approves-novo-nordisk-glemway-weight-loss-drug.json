@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/fda-approves-novo-nordisk-glemway-weight-loss-drug.mp4",
+  "voice": "elevenlabs:fda-approves-novo-nordisk-glemway-weight-loss-drug",
+  "rate": "n/a",
+  "style": "split",
+  "style_auto": false,
+  "duration": 34.64,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 32.92,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.61,
+      "idx": 0,
+      "vis_end": 2.89,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.89,
+      "end": 9.23,
+      "idx": 1,
+      "vis_end": 9.51,
+      "start_vis": 2.89
+    },
+    {
+      "kind": "beat",
+      "start": 9.51,
+      "end": 17.72,
+      "idx": 2,
+      "vis_end": 18.0,
+      "start_vis": 9.51
+    },
+    {
+      "kind": "beat",
+      "start": 18.0,
+      "end": 25.9,
+      "idx": 3,
+      "vis_end": 26.18,
+      "start_vis": 18.0
+    },
+    {
+      "kind": "outro",
+      "start": 26.18,
+      "end": 32.32,
+      "idx": 4,
+      "vis_end": 32.92,
+      "start_vis": 26.18
+    }
+  ]
+}

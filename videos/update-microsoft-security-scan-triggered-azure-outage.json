@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/update-microsoft-security-scan-triggered-azure-outage.mp4",
+  "voice": "elevenlabs:update-microsoft-security-scan-triggered-azure-outage",
+  "rate": "n/a",
+  "style": "classic",
+  "style_auto": false,
+  "duration": 34.05,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 32.28,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.48,
+      "idx": 0,
+      "vis_end": 2.76,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.76,
+      "end": 9.9,
+      "idx": 1,
+      "vis_end": 10.18,
+      "start_vis": 2.76
+    },
+    {
+      "kind": "beat",
+      "start": 10.18,
+      "end": 17.79,
+      "idx": 2,
+      "vis_end": 18.07,
+      "start_vis": 10.18
+    },
+    {
+      "kind": "beat",
+      "start": 18.07,
+      "end": 25.71,
+      "idx": 3,
+      "vis_end": 25.99,
+      "start_vis": 18.07
+    },
+    {
+      "kind": "outro",
+      "start": 25.99,
+      "end": 31.68,
+      "idx": 4,
+      "vis_end": 32.28,
+      "start_vis": 25.99
+    }
+  ]
+}
