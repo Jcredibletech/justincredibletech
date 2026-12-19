@@ -10,6 +10,8 @@ imageAlt: "A vehicle carrier ship docked at a port for automotive transport"
 imageCredit: "Farid mernissi / CC BY-SA 4.0, via Wikimedia Commons (illustrative)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/congress-passes-ban-chinese-vehicles-until-2042.mp4" poster="/justincredibletech/videos/congress-passes-ban-chinese-vehicles-until-2042.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 Chinese automakers are set to be locked out of the U.S. car market for at least 15 years after Congress gave final approval to sweeping new automotive restrictions.
 
 The House voted 405–7 on December 17 to pass the Connected Vehicle Security Act of 2026, one day after the Senate approved the measure unanimously, according to [The Guardian](https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act) and [CNBC](https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html). The legislation now heads to President Donald Trump's desk, where bill sponsor Sen. Bernie Moreno (R-Ohio) said he expects Trump to sign it.
