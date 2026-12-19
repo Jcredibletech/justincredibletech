@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/congress-passes-ban-chinese-vehicles-until-2042.mp4",
+  "voice": "elevenlabs:congress-passes-ban-chinese-vehicles-until-2042",
+  "rate": "n/a",
+  "style": "classic",
+  "style_auto": false,
+  "duration": 33.57,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 31.79,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.55,
+      "idx": 0,
+      "vis_end": 2.83,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.83,
+      "end": 9.47,
+      "idx": 1,
+      "vis_end": 9.75,
+      "start_vis": 2.83
+    },
+    {
+      "kind": "beat",
+      "start": 9.75,
+      "end": 17.0,
+      "idx": 2,
+      "vis_end": 17.28,
+      "start_vis": 9.75
+    },
+    {
+      "kind": "beat",
+      "start": 17.28,
+      "end": 24.52,
+      "idx": 3,
+      "vis_end": 24.8,
+      "start_vis": 17.28
+    },
+    {
+      "kind": "outro",
+      "start": 24.8,
+      "end": 31.19,
+      "idx": 4,
+      "vis_end": 31.79,
+      "start_vis": 24.8
+    }
+  ]
+}
