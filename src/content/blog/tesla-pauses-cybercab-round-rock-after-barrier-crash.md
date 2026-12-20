@@ -10,6 +10,8 @@ imageAlt: "An exterior oblique view of a Tesla Cybercab autonomous vehicle"
 imageCredit: "Dllu / CC BY-SA 4.0, via Wikimedia Commons (illustrative)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/tesla-pauses-cybercab-round-rock-after-barrier-crash.mp4" poster="/justincredibletech/videos/tesla-pauses-cybercab-round-rock-after-barrier-crash.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 Tesla has paused its Cybercab robotaxi service in Round Rock, Texas, and pulled vehicles back from faster roadways around Austin after an unoccupied Cybercab crashed into a roadside barrier.
 
 The single-vehicle crash occurred on December 15 along westbound RM 620 in Round Rock, just two weeks after Tesla expanded its robotaxi zone north of Austin into Round Rock and Cedar Park, according to [TechCrunch](https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/) and [Quartz](https://qz.com/tesla-robotaxi-cybercab-crash-austin-roads-121826). Nobody was inside the Cybercab and no injuries were reported.
