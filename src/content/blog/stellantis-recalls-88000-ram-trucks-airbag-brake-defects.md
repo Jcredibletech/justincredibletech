@@ -10,6 +10,8 @@ imageAlt: "A 2020 Ram 1500 Classic Crew Cab pickup truck parked outdoors"
 imageCredit: "MercurySable99 / CC BY-SA 4.0, via Wikimedia Commons"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/stellantis-recalls-88000-ram-trucks-airbag-brake-defects.mp4" poster="/justincredibletech/videos/stellantis-recalls-88000-ram-trucks-airbag-brake-defects.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 Stellantis is recalling 87,793 Ram trucks in the United States across two separate safety campaigns announced with the National Highway Traffic Safety Administration (NHTSA) on December 17, 2026.
 
 The larger recall covers an estimated 62,874 model-year 2018 through 2020 Ram 1500, 2500, and 3500 pickups, as well as certain Ram 3500 cab chassis models. According to an official [Stellantis Media statement](https://media.stellantisnorthamerica.com/newsrelease.do?id=28253&mid=1), an internal investigation found that side curtain airbag inflators in affected trucks may be susceptible to internal corrosion. Over time, that corrosion can cause cracks and potentially lead to an inflator rupture, sending metal fragments or cabin debris toward occupants.
