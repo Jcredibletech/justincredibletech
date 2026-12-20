@@ -10,6 +10,8 @@ imageAlt: "A green Rivian R2 electric SUV parked outdoors in Palo Alto, Californ
 imageCredit: "Lcaa9 / CC BY-SA 4.0, via Wikimedia Commons"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/rivian-d2-robotaxi-keeps-steering-wheel-uber-request.mp4" poster="/justincredibletech/videos/rivian-d2-robotaxi-keeps-steering-wheel-uber-request.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 Unlike Tesla's Cybercab or Amazon-owned Zoox's symmetrical pod, Rivian's upcoming driverless taxi — the R2-based D2 — looks much like a conventional electric SUV and keeps a traditional steering wheel inside the cabin. Now Rivian's autonomy chief has explained why.
 
 In an interview with [InsideEVs](https://insideevs.com/news/819453/why-rivian-r2-d2-robotaxi-keeps-steering-wheel/) published December 19, 2026, Rivian Senior Vice President of Autonomy and AI James Philbin said two main factors drove the decision: practical fleet operations and a direct request from Uber. The D2, unveiled at Rivian's December 9 Autonomy and AI Day in Palo Alto, California, is slated to enter service in 2028 exclusively on Uber's ride-hailing network, starting in San Francisco and Miami under a partnership in which Uber agreed to invest up to $1.25 billion.
