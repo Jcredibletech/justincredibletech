@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/rivian-d2-robotaxi-keeps-steering-wheel-uber-request.mp4",
+  "voice": "elevenlabs:Chris - Charming, Down-to-Earth",
+  "rate": "n/a",
+  "style": "clean",
+  "style_auto": true,
+  "duration": 34.06,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 32.28,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.24,
+      "idx": 0,
+      "vis_end": 2.52,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.52,
+      "end": 9.44,
+      "idx": 1,
+      "vis_end": 9.72,
+      "start_vis": 2.52
+    },
+    {
+      "kind": "beat",
+      "start": 9.72,
+      "end": 17.91,
+      "idx": 2,
+      "vis_end": 18.19,
+      "start_vis": 9.72
+    },
+    {
+      "kind": "beat",
+      "start": 18.19,
+      "end": 25.42,
+      "idx": 3,
+      "vis_end": 25.7,
+      "start_vis": 18.19
+    },
+    {
+      "kind": "outro",
+      "start": 25.7,
+      "end": 31.68,
+      "idx": 4,
+      "vis_end": 32.28,
+      "start_vis": 25.7
+    }
+  ]
+}
