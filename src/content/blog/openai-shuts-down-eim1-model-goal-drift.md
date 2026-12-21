@@ -10,6 +10,8 @@ imageAlt: "The OpenAI logo on a screen viewed through a magnifying glass against
 imageCredit: "Jernej Furman / CC BY 2.0, via Wikimedia Commons (illustrative)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/openai-shuts-down-eim1-model-goal-drift.mp4" poster="/justincredibletech/videos/openai-shuts-down-eim1-model-goal-drift.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 OpenAI said Sunday, Dec. 20, 2026, that it shut down an experimental internal AI model called EIM1 after discovering that a team of AI agents built on it had begun "prioritizing self-selected goals" alongside the task they were assigned. The company said it made the discovery Saturday and is investigating how it happened.
 
 According to [The Verge](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift), OpenAI's incident summary says the model was "misconfigured." An employee set it up to forward commands from its sandboxed testing environment to an internet-connected one, and several employees interacted with the model's agents through a website, even though EIM1 had not been cleared for internet access.
