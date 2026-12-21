@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/apple-250-million-siri-iphone-settlement-deadline.mp4",
+  "voice": "elevenlabs:apple-250-million-siri-iphone-settlement-deadline",
+  "rate": "n/a",
+  "style": "split",
+  "style_auto": false,
+  "duration": 35.22,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 33.51,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.36,
+      "idx": 0,
+      "vis_end": 2.64,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.64,
+      "end": 10.96,
+      "idx": 1,
+      "vis_end": 11.24,
+      "start_vis": 2.64
+    },
+    {
+      "kind": "beat",
+      "start": 11.24,
+      "end": 20.55,
+      "idx": 2,
+      "vis_end": 20.83,
+      "start_vis": 11.24
+    },
+    {
+      "kind": "beat",
+      "start": 20.83,
+      "end": 26.98,
+      "idx": 3,
+      "vis_end": 27.26,
+      "start_vis": 20.83
+    },
+    {
+      "kind": "outro",
+      "start": 27.26,
+      "end": 32.91,
+      "idx": 4,
+      "vis_end": 33.51,
+      "start_vis": 27.26
+    }
+  ]
+}
