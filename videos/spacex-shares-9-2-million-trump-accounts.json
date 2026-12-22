@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/spacex-shares-9-2-million-trump-accounts.mp4",
+  "voice": "elevenlabs:spacex-shares-9-2-million-trump-accounts",
+  "rate": "n/a",
+  "style": "classic",
+  "style_auto": true,
+  "duration": 35.21,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 33.5,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.5,
+      "idx": 0,
+      "vis_end": 2.78,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.78,
+      "end": 10.52,
+      "idx": 1,
+      "vis_end": 10.8,
+      "start_vis": 2.78
+    },
+    {
+      "kind": "beat",
+      "start": 10.8,
+      "end": 19.77,
+      "idx": 2,
+      "vis_end": 20.05,
+      "start_vis": 10.8
+    },
+    {
+      "kind": "beat",
+      "start": 20.05,
+      "end": 27.31,
+      "idx": 3,
+      "vis_end": 27.59,
+      "start_vis": 20.05
+    },
+    {
+      "kind": "outro",
+      "start": 27.59,
+      "end": 32.9,
+      "idx": 4,
+      "vis_end": 33.5,
+      "start_vis": 27.59
+    }
+  ]
+}
