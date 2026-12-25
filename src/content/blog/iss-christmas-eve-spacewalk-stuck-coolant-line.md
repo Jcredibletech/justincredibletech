@@ -10,6 +10,8 @@ imageAlt: "Canadian Space Agency astronaut Joshua Kutryk in a white spacesuit te
 imageCredit: "NASA / Public domain, via NASA Image and Video Library (illustrative: Joshua Kutryk during an Oct. 29, 2026, spacewalk, not the Dec. 24 spacewalk)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/iss-christmas-eve-spacewalk-stuck-coolant-line.mp4" poster="/justincredibletech/videos/iss-christmas-eve-spacewalk-stuck-coolant-line.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 Two astronauts went outside the International Space Station on Christmas Eve, Thursday, Dec. 24, 2026, to begin replacing a failed coolant pump. They made progress, but a stubborn fluid connector would not come loose, and the pump swap was pushed to a follow-up spacewalk planned for Saturday, Dec. 26.
 
 ## What happened

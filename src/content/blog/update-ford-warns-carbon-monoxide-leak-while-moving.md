@@ -10,6 +10,8 @@ imageAlt: "A red Ford Bronco Sport Badlands parked on a gravel strip in front of
 imageCredit: "Alexander Migl / CC BY-SA 4.0, via Wikimedia Commons (illustrative: Ford Bronco Sport Badlands in Germany)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/update-ford-warns-carbon-monoxide-leak-while-moving.mp4" poster="/justincredibletech/videos/update-ford-warns-carbon-monoxide-leak-while-moving.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 *This is an update to our December 2 story, [Ford Recalls More Than 700,000 Escape and Bronco Sport SUVs Over Carbon Monoxide Leak Risk](/blog/ford-escape-bronco-sport-carbon-monoxide-recall/).*
 
 Ford said Wednesday, Dec. 23, 2026, that carbon monoxide from an exhaust system defect on Bronco Sport and Escape SUVs can also leak into the cabin while the vehicles are moving, not just while they sit idling. The company also gave owners updated advice on what to do if they notice warning signs.
