@@ -10,6 +10,8 @@ imageAlt: "The Ambassador Bridge spanning the Detroit River, with the Gordie How
 imageCredit: "TheWxResearcher / CC0, via Wikimedia Commons (illustrative: the Ambassador Bridge between Detroit and Windsor, April 2026)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/canada-auto-tariff-deadline-january-1.mp4" poster="/justincredibletech/videos/canada-auto-tariff-deadline-january-1.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 U.S. auto industry leaders are warning that President Donald Trump's threatened increase in tariffs on Canadian vehicles and auto parts could badly hurt American carmakers, with a Jan. 1, 2027, deadline now less than a week away. Many of them, however, doubt he will follow through.
 
 ## What is at stake
