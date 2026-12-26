@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/iss-spacewalk-moved-to-dec-27.mp4",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+6%",
+  "style": "card",
+  "style_auto": false,
+  "duration": 35.08,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 33.34,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.22,
+      "idx": 0,
+      "vis_end": 2.5,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.5,
+      "end": 10.61,
+      "idx": 1,
+      "vis_end": 10.89,
+      "start_vis": 2.5
+    },
+    {
+      "kind": "beat",
+      "start": 10.89,
+      "end": 18.24,
+      "idx": 2,
+      "vis_end": 18.52,
+      "start_vis": 10.89
+    },
+    {
+      "kind": "beat",
+      "start": 18.52,
+      "end": 25.81,
+      "idx": 3,
+      "vis_end": 26.09,
+      "start_vis": 18.52
+    },
+    {
+      "kind": "outro",
+      "start": 26.09,
+      "end": 32.74,
+      "idx": 4,
+      "vis_end": 33.34,
+      "start_vis": 26.09
+    }
+  ]
+}
