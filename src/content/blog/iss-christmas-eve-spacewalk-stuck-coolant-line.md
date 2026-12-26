@@ -1,6 +1,6 @@
 ---
 title: "Stuck Coolant Line Stalls Christmas Eve Spacewalk to Replace Failed ISS Pump"
-description: "A stuck ammonia line stalled a Dec. 24, 2026, ISS spacewalk to replace a failed coolant pump; NASA plans another spacewalk on Dec. 26 to finish the job."
+description: "A stuck ammonia line stalled a Dec. 24, 2026, ISS spacewalk to replace a failed coolant pump; NASA now plans the next spacewalk no earlier than Dec. 27."
 pubDate: 2026-12-25
 section: "space"
 tags: ["NASA", "International Space Station", "Spacewalk", "ISS"]
@@ -10,9 +10,9 @@ imageAlt: "Canadian Space Agency astronaut Joshua Kutryk in a white spacesuit te
 imageCredit: "NASA / Public domain, via NASA Image and Video Library (illustrative: Joshua Kutryk during an Oct. 29, 2026, spacewalk, not the Dec. 24 spacewalk)"
 ---
 
-<video controls playsinline preload="metadata" src="/justincredibletech/videos/iss-christmas-eve-spacewalk-stuck-coolant-line.mp4" poster="/justincredibletech/videos/iss-christmas-eve-spacewalk-stuck-coolant-line.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/iss-spacewalk-moved-to-dec-27.mp4" poster="/justincredibletech/videos/iss-spacewalk-moved-to-dec-27.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
 
-Two astronauts went outside the International Space Station on Christmas Eve, Thursday, Dec. 24, 2026, to begin replacing a failed coolant pump. They made progress, but a stubborn fluid connector would not come loose, and the pump swap was pushed to a follow-up spacewalk planned for Saturday, Dec. 26.
+Two astronauts went outside the International Space Station on Christmas Eve, Thursday, Dec. 24, 2026, to begin replacing a failed coolant pump. They made progress, but a stubborn fluid connector would not come loose, and the pump swap was pushed to a follow-up spacewalk, now set for no earlier than Sunday, Dec. 27.
 
 ## What happened
 
@@ -34,8 +34,8 @@ The problem began Monday, Dec. 21, when the "B" side of the station's two extern
 
 ## What's next
 
-A second spacewalk is scheduled for Saturday, Dec. 26, to free the remaining lines and swap the pumps. A third, if needed, is tentatively set for Tuesday, Dec. 29, Space.com reported.
+Update: [NASA moved the second spacewalk](https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/) from Saturday, Dec. 26, to no earlier than Sunday, Dec. 27, at 7:30 a.m. EST. Menon and Kutryk will continue working to remove the failed pump and install the spare. A third spacewalk will be scheduled if necessary.
 
 For more station news, see our earlier story on [SpaceX launching Cygnus XL to the ISS](/blog/spacex-doubleheader-cygnus-xl-ussf-380/). More coverage is on our [space page](/space/).
 
-Will the stuck connector come free on Saturday's spacewalk?
+Will the stuck connector come free on the next spacewalk?
