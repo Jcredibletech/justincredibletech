@@ -10,6 +10,8 @@ imageAlt: "A blue Alpine A390 electric crossover on display indoors, seen from t
 imageCredit: "Alexandre Prevot / CC BY-SA 4.0, via Wikimedia Commons (illustrative: an Alpine A390 on display)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/alpine-a390-stop-driving-fire-risk.mp4" poster="/justincredibletech/videos/alpine-a390-stop-driving-fire-risk.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 Alpine, the sports car brand owned by Renault Group, has told owners of 1,783 of its electric A390 crossovers in France to stop driving them immediately, saying it cannot rule out a fire linked to a possible defect in the rear inverter. Dealers began contacting owners on Thursday, Dec. 24, 2026, and the company confirmed the campaign on Friday.
 
 ## What Alpine told owners

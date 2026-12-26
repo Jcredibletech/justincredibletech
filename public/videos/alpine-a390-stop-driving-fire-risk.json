@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/alpine-a390-stop-driving-fire-risk.mp4",
+  "voice": "elevenlabs:alpine-a390-stop-driving-fire-risk",
+  "rate": "n/a",
+  "style": "classic",
+  "style_auto": false,
+  "duration": 32.19,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 30.44,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.42,
+      "idx": 0,
+      "vis_end": 2.7,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.7,
+      "end": 9.35,
+      "idx": 1,
+      "vis_end": 9.63,
+      "start_vis": 2.7
+    },
+    {
+      "kind": "beat",
+      "start": 9.63,
+      "end": 16.84,
+      "idx": 2,
+      "vis_end": 17.12,
+      "start_vis": 9.63
+    },
+    {
+      "kind": "beat",
+      "start": 17.12,
+      "end": 23.17,
+      "idx": 3,
+      "vis_end": 23.45,
+      "start_vis": 17.12
+    },
+    {
+      "kind": "outro",
+      "start": 23.45,
+      "end": 29.84,
+      "idx": 4,
+      "vis_end": 30.44,
+      "start_vis": 23.45
+    }
+  ]
+}
