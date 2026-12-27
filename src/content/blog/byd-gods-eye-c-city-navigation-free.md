@@ -10,6 +10,8 @@ imageAlt: "A lime-green BYD Seagull electric hatchback on display, seen from the
 imageCredit: "Ethan Llamas / CC BY-SA 4.0, via Wikimedia Commons (illustrative: a 2025 BYD Seagull)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/byd-gods-eye-c-city-navigation-free.mp4" poster="/justincredibletech/videos/byd-gods-eye-c-city-navigation-free.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 BYD has started rolling out city navigation assisted driving to God's Eye C, the entry-level tier of its driver-assistance systems, and says the feature will be free for life. The company announced the over-the-air update at an event on Sunday, Dec. 27, 2026, and said the phased rollout will cover about 3 million users in China.
 
 ## What BYD announced
