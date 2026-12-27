@@ -1,0 +1,59 @@
+{
+  "out": "/tmp/gas-test.mp4",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+28%",
+  "style": "split",
+  "style_auto": false,
+  "duration": 34.16,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 32.43,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.36,
+      "idx": 0,
+      "vis_end": 2.64,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.64,
+      "end": 10.68,
+      "idx": 1,
+      "vis_end": 10.96,
+      "start_vis": 2.64
+    },
+    {
+      "kind": "beat",
+      "start": 10.96,
+      "end": 18.07,
+      "idx": 2,
+      "vis_end": 18.35,
+      "start_vis": 10.96
+    },
+    {
+      "kind": "beat",
+      "start": 18.35,
+      "end": 25.84,
+      "idx": 3,
+      "vis_end": 26.12,
+      "start_vis": 18.35
+    },
+    {
+      "kind": "outro",
+      "start": 26.12,
+      "end": 31.83,
+      "idx": 4,
+      "vis_end": 32.43,
+      "start_vis": 26.12
+    }
+  ]
+}
