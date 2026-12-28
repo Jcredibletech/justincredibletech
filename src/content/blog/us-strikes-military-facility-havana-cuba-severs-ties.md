@@ -10,6 +10,8 @@ imageAlt: "El Capitolio, the domed capitol building in Havana, Cuba, with palm t
 imageCredit: "Carol M. Highsmith / Public domain, via Wikimedia Commons (illustrative: El Capitolio in Havana)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/us-strikes-military-facility-havana-cuba-severs-ties.mp4" poster="/justincredibletech/videos/us-strikes-military-facility-havana-cuba-severs-ties.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 The United States carried out a military strike on a facility in Havana early Monday, Dec. 28, 2026, President Donald Trump said. Cuba condemned the attack, and its foreign minister announced that Cuba was severing diplomatic relations with the United States.
 
 ## What the U.S. said
