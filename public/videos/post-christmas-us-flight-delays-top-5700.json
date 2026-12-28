@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/post-christmas-us-flight-delays-top-5700.mp4",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+24%",
+  "style": "classic",
+  "style_auto": false,
+  "duration": 35.36,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 33.58,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.44,
+      "idx": 0,
+      "vis_end": 2.72,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.72,
+      "end": 11.5,
+      "idx": 1,
+      "vis_end": 11.78,
+      "start_vis": 2.72
+    },
+    {
+      "kind": "beat",
+      "start": 11.78,
+      "end": 20.64,
+      "idx": 2,
+      "vis_end": 20.92,
+      "start_vis": 11.78
+    },
+    {
+      "kind": "beat",
+      "start": 20.92,
+      "end": 27.56,
+      "idx": 3,
+      "vis_end": 27.84,
+      "start_vis": 20.92
+    },
+    {
+      "kind": "outro",
+      "start": 27.84,
+      "end": 32.98,
+      "idx": 4,
+      "vis_end": 33.58,
+      "start_vis": 27.84
+    }
+  ]
+}
