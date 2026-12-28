@@ -10,6 +10,8 @@ imageAlt: "A white Leapmotor C10 electric SUV parked outdoors, seen from the fro
 imageCredit: "Alexander Migl / CC BY-SA 4.0, via Wikimedia Commons (illustrative: a Leapmotor C10 at an auto show in Leonberg, Germany, 2026)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/leapmotor-passes-1-million-annual-sales.mp4" poster="/justincredibletech/videos/leapmotor-passes-1-million-annual-sales.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 Chinese electric vehicle maker Leapmotor said Monday, Dec. 28, 2026, that its global sales for 2026 have passed 1 million vehicles, reaching its annual target ahead of schedule. The company said it is the first Chinese EV startup to cross 1 million in annual sales.
 
 ## What Leapmotor announced

@@ -1,0 +1,59 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/leapmotor-passes-1-million-annual-sales.mp4",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+30%",
+  "style": "split",
+  "style_auto": true,
+  "duration": 34.44,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 32.67,
+    "duration": 1.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.17,
+      "idx": 0,
+      "vis_end": 2.45,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.45,
+      "end": 8.69,
+      "idx": 1,
+      "vis_end": 8.97,
+      "start_vis": 2.45
+    },
+    {
+      "kind": "beat",
+      "start": 8.97,
+      "end": 19.68,
+      "idx": 2,
+      "vis_end": 19.96,
+      "start_vis": 8.97
+    },
+    {
+      "kind": "beat",
+      "start": 19.96,
+      "end": 26.36,
+      "idx": 3,
+      "vis_end": 26.64,
+      "start_vis": 19.96
+    },
+    {
+      "kind": "outro",
+      "start": 26.64,
+      "end": 32.07,
+      "idx": 4,
+      "vis_end": 32.67,
+      "start_vis": 26.64
+    }
+  ]
+}
