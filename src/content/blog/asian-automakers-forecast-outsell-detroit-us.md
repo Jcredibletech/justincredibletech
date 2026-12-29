@@ -10,6 +10,8 @@ imageAlt: "Black 2025 Toyota RAV4 Hybrid parked on a street beside other vehicle
 imageCredit: "TTTNIS / CC0, via Wikimedia Commons (illustrative)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/asian-automakers-forecast-outsell-detroit-us.mp4" poster="/justincredibletech/videos/asian-automakers-forecast-outsell-detroit-us.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 Toyota, Honda and Hyundai are projected to finish 2026 with more combined U.S. new-vehicle sales than General Motors, Ford and Stellantis, the Detroit-based Big Three, according to Cox Automotive data. [The Washington Post](https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/) reported on Dec. 29 that, if the forecast holds, it would be the first time the three Asian automakers outsold their Detroit rivals over a full year.
 
 ## The projected numbers
