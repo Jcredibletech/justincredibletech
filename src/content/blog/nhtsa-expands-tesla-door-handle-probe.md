@@ -10,6 +10,8 @@ imageAlt: "White 2024 Tesla Model Y parked in front of a garage"
 imageCredit: "LuvsMG481 / CC BY-SA 4.0, via Wikimedia Commons (illustrative)"
 ---
 
+<video controls playsinline preload="metadata" src="/justincredibletech/videos/nhtsa-expands-tesla-door-handle-probe.mp4" poster="/justincredibletech/videos/nhtsa-expands-tesla-door-handle-probe.png" style="width:100%;max-width:420px;display:block;margin:0 auto 1.5rem;border-radius:12px;"></video>
+
 The National Highway Traffic Safety Administration has expanded its investigation of Tesla's electronic door handles to about 3.7 million vehicles, according to a government filing released Dec. 29, 2026. The wider probe covers the Model S, Model X, Model 3, Model Y and Cybertruck, [Electrek](https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/) and [Transport Topics](https://www.ttnews.com/articles/nhtsa-tesla-door-handles), publishing a Bloomberg report, said.
 
 ## What changed

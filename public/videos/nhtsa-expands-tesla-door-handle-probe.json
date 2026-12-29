@@ -1,0 +1,60 @@
+{
+  "out": "/workspace/justincredibletech/public/videos/nhtsa-expands-tesla-door-handle-probe.mp4",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+30%",
+  "style": "clean",
+  "style_auto": false,
+  "duration": 32.61,
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "end_card": {
+    "start": 29.81,
+    "duration": 2.8,
+    "url": "justincredibletech.com"
+  },
+  "timeline": [
+    {
+      "kind": "intro",
+      "start": 0.3,
+      "end": 2.39,
+      "idx": 0,
+      "vis_end": 2.67,
+      "start_vis": 0.0
+    },
+    {
+      "kind": "beat",
+      "start": 2.67,
+      "end": 8.48,
+      "idx": 1,
+      "vis_end": 8.76,
+      "start_vis": 2.67
+    },
+    {
+      "kind": "beat",
+      "start": 8.76,
+      "end": 16.82,
+      "idx": 2,
+      "vis_end": 17.1,
+      "start_vis": 8.76
+    },
+    {
+      "kind": "beat",
+      "start": 17.1,
+      "end": 23.51,
+      "idx": 3,
+      "vis_end": 23.79,
+      "start_vis": 17.1
+    },
+    {
+      "kind": "outro",
+      "start": 23.79,
+      "end": 29.21,
+      "idx": 4,
+      "vis_end": 29.81,
+      "start_vis": 23.79
+    }
+  ],
+  "series_tag": "JustinCredible Tech Daily \u00b7 Ep 103"
+}
